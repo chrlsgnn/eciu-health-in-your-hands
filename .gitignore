@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Data and outputs (photos, exports)
+*.heic
+*.HEIC
+*.jpg
+*.jpeg
+*.JPG
+*.png
+*.tif
+*.tiff
+*.csv
